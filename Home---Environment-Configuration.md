@@ -45,4 +45,15 @@ Join wks01 to domain: henry.local
 **MGMT01**
 In powershell, configure the network using `sconfig`
 
+configure `
+IP:10.0.5.10
+gateway: 10.0.5.2
+dns: 10.0.5.5
+hostname: mgmt01-henry
+Domain: henry.local
+`
+
+Once finished, install "Remote Server Administration Tools" in Server Manager
+
+
 
