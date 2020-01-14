@@ -55,22 +55,22 @@ Domain: henry.local
 
 Once finished, install "Remote Server Administration Tools" in Server Manager
 
-run `$Userfirst = Read-Host "User first name: "
-$Usersec = Read-Host "user second name: "
-$userlogon = Read-Host "user log-in name"
+run `$Userfirst = Read-Host "User first name: "`
+`$Usersec = Read-Host "user second name: "`
+`$userlogon = Read-Host "user log-in name"`
 
 
 
-New-ADUser henryadmin-GivenName "henry" -Surname "howell" -SamAccountName "henry.howell-adm" -UserPrincipalName "henry.howell-adm" -AccountPassword(Read-Host -AsSecureString "enter password" ) -Enabled $true
-echo "useradmin made"
-Add-ADGroupMember -Identity "Domain Admins" -Members henry.howell-adm
-echo "added to admin group"
+`New-ADUser henryadmin-GivenName "henry" -Surname "howell" -SamAccountName "henry.howell-adm" -UserPrincipalName "henry.howell-adm" -AccountPassword(Read-Host -AsSecureString "enter password" ) -Enabled $true`
+`echo "useradmin made"`
+`Add-ADGroupMember -Identity "Domain Admins" -Members henry.howell-adm`
+`echo "added to admin group"`
 
-Add-DnsServerResourceRecordA -Name "fw01-henry" -CreatePtr -ZoneName "henry.local" -AllowUpdateAny -IPv4Address "10.0.5.2" 
-echo "Record A made"
-Add-DnsServerResourceRecordPtr -Name 'fw01-Henry' -ZoneName "10.0.5.in-addr.arpa" -PtrDomainName "fw01-henry.henry.local" -ComputerName "fw01-henry.henry.local"-AllowUpdateAny 
-echo "ptr for record a made"
-ping fw01-henry.henry.local`
+`Add-DnsServerResourceRecordA -Name "fw01-henry" -CreatePtr -ZoneName "henry.local" -AllowUpdateAny -IPv4Address "10.0.5.2" `
+`echo "Record A made"`
+`Add-DnsServerResourceRecordPtr -Name 'fw01-Henry' -ZoneName "10.0.5.in-addr.arpa" -PtrDomainName "fw01-henry.henry.local" -ComputerName "fw01-henry.henry.local"-AllowUpdateAny `
+`echo "ptr for record a made"`
+`ping fw01-henry.henry.local`
 
 
 
