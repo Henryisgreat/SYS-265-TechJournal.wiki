@@ -1,0 +1,1 @@
+Firstly, begin by chosing the server that you are installing active directory on. Go to "Add Roles & Features" and select "DHCP" in roles. 
