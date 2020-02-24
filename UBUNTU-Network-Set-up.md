@@ -32,3 +32,6 @@ Set the hostname
 
 To fully add Ubuntu to the domain use 
 `sudo apt-get install samba krb5-config krb5-user winbind libpam-winbind libnss-winbind`
+
+FOLATER
+`ssh-keygen -t rsa -C "username" `
