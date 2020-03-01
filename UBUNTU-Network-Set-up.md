@@ -35,3 +35,4 @@ To fully add Ubuntu to the domain use
 
 FOLATER
 `ssh-keygen -t rsa -C "username" `
+
