@@ -18,4 +18,7 @@ Add DFS Replication server role to both DFS1 and DFS2. Open the DFS Management C
 
 ## Notes
 If presented with kerberos error on server manager when attempting server refresh, try to log into dfs as a domain admin. If that works then reboot the servers. 
+
+This occurs if you are using a local Administrator account on MGMT. It will cause many problems in the future if you dont sign in as a domain admin.
+**SIGN IN AS A DOMAIN ADMINISTRATOR, NOT LOCAL** 
 FOLATER::windows server conf
